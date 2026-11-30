@@ -1,9 +1,11 @@
 ---
 layout: publication
+date: 2026-12-06
+permalink: /publications/2026/11/07/grigsby-neurips26-metabfm/
 title: "Meta-Reinforcement Learning with Zero-Shot Reinforcement Learning"
 authors: "Jake Grigsby, Siddhant Agarwal&dagger;, Yu Lei&dagger;, Leonidas Varveropoulos&dagger;, Yuke Zhu"
 pub_info_name: "Conference on Neural Information Processing Systems (NeurIPS)"
-pub_info_date: "2026"
+pub_info_date: "December 2026"
 note: "&dagger; Equal contribution."
 excerpt: "MetaBFM combines supervised meta-reinforcement learning with reward-free behavior learning, enabling agents to adapt online to new environments and objectives beyond their training rewards."
 images:
